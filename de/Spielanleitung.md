@@ -1,5 +1,7 @@
 # Spielanleitung
 
+**Deutsch** · [English](How-to-Play)
+
 ## Das Ziel
 
 Im Modus **Eroberung** gewinnt, wer als Letzter noch Städte besitzt. Im Modus **Perfektion** endet das Spiel nach 30 Runden, und die höchste Punktzahl gewinnt. Punkte gibt es für Städte, Bevölkerung, Technologien, Einheiten, erkundetes Land, Gebäude, Ruinen, Leuchttürme und Monumente.
@@ -44,9 +46,13 @@ Die Karte ist die Hauptsache; alles Weitere liegt in schwebenden Kärtchen an de
 
 Wächst eine Stadt auf eine neue Stufe, wählst du eine Belohnung (siehe [Städte und Gebäude](Staedte-und-Gebaeude)).
 
+## Söldnerlager
+
+Auf jeder Karte stehen ein paar Zeltlager abseits der Startstädte. Jedes bietet eine bestimmte Einheit an, zum Beispiel einen Ritter oder einen Armbrustschützen. Zieh eine eigene Landeinheit auf das Lager und wähle **Anwerben**: Die Einheit erscheint daneben, auch wenn du die passende Technologie noch nicht hast. Jeder Stamm kann jedes Lager einmal nutzen; der Preis steht auf dem Knopf (siehe [Städte und Gebäude](Staedte-und-Gebaeude)).
+
 ## Nebel
 
-Unentdecktes Land liegt unter Nebel. Einheiten und Städte decken ihre Umgebung auf; Berge geben mehr Sicht. Entdecktes, aber gerade unbeobachtetes Land ist abgedunkelt – dort siehst du keine fremden Einheiten, und Städte zeigen den Stand, in dem du sie zuletzt gesehen hast.
+Unentdecktes Land liegt unter Nebel. Einheiten und Städte decken ihre Umgebung auf; Berge und Hügel geben mehr Sicht. Entdecktes, aber gerade unbeobachtetes Land ist abgedunkelt – dort siehst du keine fremden Einheiten, und Städte zeigen den Stand, in dem du sie zuletzt gesehen hast. Für die KI gilt dasselbe: Sie plant nur mit dem, was ihr Stamm gerade sieht oder schon entdeckt hat, und muss dich erst finden.
 
 ## Schonfrist und Diplomatie
 

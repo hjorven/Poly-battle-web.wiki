@@ -1,0 +1,39 @@
+# Spielmodi
+
+**Deutsch** · [English](Game-Modes)
+
+Alle Modi starten im Menü unter **Spielen**. Stamm und Spieleinstellungen (Kartengröße, Kartentyp, KI-Stärke, Gegnerzahl, Start-Sterne) merkt sich der Browser.
+
+| Modus | Spieler | Server nötig | Gespeichert |
+|---|---|---|---|
+| **Gegen KI** | du gegen 1–5 KI-Stämme | nein | im Browser, „Weiterspielen“ im Menü |
+| **Hotseat** | 2–5 Menschen an einem Gerät | nein | im Browser |
+| **Online** | 2–5 Menschen, optional 0–3 KI | ja | auf dem Server, über den Link erreichbar |
+| **Tutorial** | du gegen eine leichte KI, mit Anleitung | nein | im Browser |
+| **Tagesherausforderung** | gleiche Karte für alle, 30 Runden | nur für die Bestenliste | im Browser |
+| **Wochen-Herausforderung** | feste Karte mit Sonderregel | nur für die Bestenliste | im Browser |
+| **Kampagne** | 13 Missionen | nein | im Browser |
+
+## Hotseat
+
+Zwischen den Zügen erscheint ein Übergabe-Bildschirm, damit niemand die Karte des anderen sieht.
+
+## Online
+
+1. **Online** wählen – das Spiel legt eine Partie an und zeigt einen Link.
+2. Link teilen. Wer ihn öffnet, setzt sich auf einen freien Platz.
+3. Wer am Zug ist, spielt; die anderen sehen die Züge, sobald sie gespeichert sind.
+
+Sind alle Plätze besetzt, sehen nur noch die Mitspieler die Partie. Zuschauen geht erst nach dem Ende, sonst ließe sich der Nebel mit einem zweiten Fenster umgehen.
+
+KI-Gegner in Online-Partien rechnet das Gerät des Spielers, der gerade seinen Zug beendet hat. Schließt er den Tab, bevor die KI fertig ist, rechnet nach zwei Minuten das Gerät eines anderen Mitspielers weiter.
+
+**Deine Online-Partien** stehen im Menü unter „Spielen“, wer am Zug ist zuerst. Mit dem Profil-Code siehst du sie auch auf einem anderen Gerät.
+
+**Aufgeben und Abwesende:** Im Menü einer laufenden Partie gibt „Aufgeben“ deinen Stamm an die KI, die Partie läuft für die anderen weiter. Kommt ein Mitspieler nicht mehr, kannst du einen nie besetzten Platz sofort mit der KI füllen und den Stamm eines Spielers, der seit 24 Stunden nicht gezogen hat, an die KI geben. Partien, die 30 Tage ruhen, werden gelöscht.
+
+**Wenn du dran bist:** Kommt der Zug deines Mitspielers an, hörst du einen Ton. Liegt der Tab im Hintergrund, blinkt sein Titel „Du bist am Zug“. Unter Spieleinstellungen, „Mitteilung, wenn du online am Zug bist“, kannst du zusätzlich Browser-Mitteilungen einschalten. Auf iPad und iPhone zeigt Safari Mitteilungen nur für installierte Web-Apps, dort bleiben Ton und Titel.
+
+## Herausforderungen und Kampagne
+
+Details zu Missionen und Wochenregeln: [Kampagne und Herausforderungen](Kampagne-und-Herausforderungen).
